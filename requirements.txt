@@ -1,0 +1,50 @@
+# WDT — Warehouse Digital Twin
+# Core dependencies
+
+# Web framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.18
+
+# Database
+sqlalchemy==2.0.36
+psycopg2-binary==2.9.10
+alembic==1.14.1
+
+# Validation & settings
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-dotenv==1.0.1
+
+# Simulation
+simpy==4.1.1
+
+# Data & reporting
+openpyxl==3.1.5
+pandas==2.2.3
+numpy==1.26.4
+
+# Machine learning & forecasting
+scikit-learn==1.6.1
+prophet==1.1.6
+
+# Dashboard
+streamlit==1.41.1
+
+# HTTP client
+httpx==0.28.1
+
+# Authentication
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# WebSocket
+websockets==14.1
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.25.0
+pytest-cov==6.0.0
+
+# ASGI server (production)
+gunicorn==23.0.0

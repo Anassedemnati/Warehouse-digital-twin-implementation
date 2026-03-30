@@ -1,0 +1,61 @@
+[
+  {
+    "order_number": "SO-TEST-0001",
+    "order_type": "OUTBOUND",
+    "status": "PENDING",
+    "customer_id": "CUST-TEST-001",
+    "priority": 1,
+    "lines": [
+      {"sku": "ELEC-001", "quantity_ordered": 10},
+      {"sku": "PACK-001", "quantity_ordered": 5},
+      {"sku": "CONS-001", "quantity_ordered": 2}
+    ]
+  },
+  {
+    "order_number": "SO-TEST-0002",
+    "order_type": "OUTBOUND",
+    "status": "PICKING",
+    "customer_id": "CUST-TEST-002",
+    "priority": 2,
+    "lines": [
+      {"sku": "FING-001", "quantity_ordered": 3},
+      {"sku": "FING-002", "quantity_ordered": 1}
+    ]
+  },
+  {
+    "order_number": "PO-TEST-0001",
+    "order_type": "INBOUND",
+    "status": "PENDING",
+    "supplier_name": "Global Components Ltd",
+    "priority": 3,
+    "lines": [
+      {"sku": "ELEC-004", "quantity_ordered": 500},
+      {"sku": "ELEC-005", "quantity_ordered": 200},
+      {"sku": "RAWM-001", "quantity_ordered": 50}
+    ]
+  },
+  {
+    "order_number": "SO-TEST-0003",
+    "order_type": "OUTBOUND",
+    "status": "PENDING",
+    "customer_id": "CUST-TEST-003",
+    "priority": 1,
+    "lines": [
+      {"sku": "FING-003", "quantity_ordered": 2},
+      {"sku": "ELEC-002", "quantity_ordered": 8},
+      {"sku": "PACK-002", "quantity_ordered": 3},
+      {"sku": "CONS-005", "quantity_ordered": 10}
+    ]
+  },
+  {
+    "order_number": "PO-TEST-0002",
+    "order_type": "INBOUND",
+    "status": "DISPATCHED",
+    "supplier_name": "PackRight Industries",
+    "priority": 4,
+    "lines": [
+      {"sku": "PACK-001", "quantity_ordered": 200},
+      {"sku": "PACK-006", "quantity_ordered": 50}
+    ]
+  }
+]
